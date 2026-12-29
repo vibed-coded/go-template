@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package template.greetings.v1;
+
+option go_package = "github.com/vibed-coded/go-template/internal/rpc/v1;greetingsv1";
+
+service GreetingService {
+  rpc Greet (GreetRequest) returns (GreetReply);
+}
+
+message GreetRequest {
+  string name = 1;
+}
+
+message GreetReply {
+  string greeting = 1;
+}

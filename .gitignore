@@ -1,0 +1,15 @@
+# Go toolchain and local tools
+.bin/
+*.test
+*.out
+*.pprof
+
+# Reports and local configuration
+/reports/
+.env
+.env.*
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/

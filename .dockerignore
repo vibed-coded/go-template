@@ -1,0 +1,9 @@
+# Send only the source and module metadata required by the build.
+**
+!go.mod
+!go.sum
+!cmd/
+!internal/
+!migrations/
+**/.env
+**/.env.*
